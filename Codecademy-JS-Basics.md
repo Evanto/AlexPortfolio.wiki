@@ -5,9 +5,12 @@
 #### const
 constant (not rewritable) variables. You assign them a value once and can't reassign it.
 #### let, var
-rewritable variables with differences in scope in several cases:
-Block
-If you have a function with a block inside (ex.: loop), `var` is visible anywhere in the function, while `let` is visible only inside the block (loop):
+Rewritable variables with differences in scope in cases of Block, Redeclaration, Global.    
+Block    
+If you have a function with a block inside (ex.: loop):
+- `var` is visible anywhere in the function    
+- `let` is visible only inside the block (loop)   
+
 ```
 function allyIlliterate() {
     //tuce is *not* visible out here
