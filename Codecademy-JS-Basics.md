@@ -37,7 +37,7 @@ Under strict mode, `var` lets you re-declare the same variable in the same scope
 ```
 'use strict';
 var me = 'foo';
-var me = 'bar'; // No problem, `me` is replaced.
+var me = 'bar'; // now `me` equals `bar`
 ```
 ```
 'use strict';
