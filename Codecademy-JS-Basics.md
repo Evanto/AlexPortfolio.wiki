@@ -16,7 +16,8 @@ let:
 - can't be used as a property on a global object
 - under strict mode, can't be reassigned     
  
-- Block: If you have a function with a block inside (ex.: loop):  
+- Block:       
+If you have a function with a block inside (ex.: loop):  
 - `var` is visible anywhere in the function    
 - `let` is visible only inside the block (loop)   
 ```
