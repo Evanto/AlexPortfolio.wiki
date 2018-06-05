@@ -1,7 +1,7 @@
  ## 1. Introduction
 
 ### 1.1 Variables
-[Difference between using “let” and “var”](https://stackoverflow.com/questions/762011/whats-the-difference-between-using-let-and-var-to-declare-a-variable-in-jav)
+[Difference between using “let” and “var” (SO)](https://stackoverflow.com/questions/762011/whats-the-difference-between-using-let-and-var-to-declare-a-variable-in-jav)
 #### const
 Constant (non-rewritable) variables. You assign them once and can't reassign.
 #### let, var
@@ -11,28 +11,29 @@ Rewritable variables with differences in scope in cases of Block, Redeclaration,
 - `let` is visible only inside the block (loop)   
 ```
 function allyIlliterate() {
-    //tuce is *not* visible out here
+    //tuce is NOT VISIBLE here
 
     for( let tuce = 0; tuce < 5; tuce++ ) {
-        //tuce is only visible in here (and in the for() parentheses)
+        //tuce is only VISIBLE here (and in the for() parentheses)
         //and there is a separate tuce variable for each iteration of the loop
     }
 
-    //tuce is *not* visible out here
+    //tuce is NOT VISIBLE here
 }
 
 function byE40() {
-    //nish *is* visible out here
+    //nish is VISIBLE here
 
     for( var nish = 0; nish < 5; nish++ ) {
-        //nish is visible to the whole function
+        //nish is VISIBLE to the whole function
     }
 
-    //nish *is* visible out here
+    //nish is VISIBLE here
 }
 ```
 - Redeclaration      
-Under strict mode, `var` lets you re-declare the same variable in the same scope. `let` won't:     
+Under strict mode, `var` lets you re-declare the same variable in the same scope. `let` won't:  
+[Strict Mode (Mozilla)](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Strict_mode)   
 ```
 'use strict';
 var me = 'foo';
