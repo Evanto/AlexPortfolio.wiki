@@ -6,12 +6,12 @@
 Constant (non-rewritable) variables. You assign them once and can't reassign.
 #### let, var
 Rewritable variables with differences in scope/behaviour in cases of Block, Redeclaration, Global.    
-var:     
+#### var:     
 - available anywhere in a function, even if declared in a block inside it
 - as a global variable, can be used as a property on a global object
 - under strict mode, can be reassigned in the same scope
 
-let:     
+#### let:     
 - available only in the block where it declared, not available in its function
 - can't be used as a property on a global object
 - under strict mode, can't be reassigned     
@@ -65,17 +65,9 @@ let me = 'go';  // globally scoped
 console.log(window.i); // 'able'
 console.log(window.me); // undefined
 ```
-
-
-They are similar in: 
-- global scope
-- Functions
-
-
 `var` is scoped to the nearest function block, `let` is scoped to the nearest enclosing block, which can be smaller than a function block. Both are global if outside any block.
 
 Also, variables declared with `let` are not accessible before they are declared in their enclosing block. This will throw a ReferenceError exception.
-
 
 ### 1.2 Functions       
 
