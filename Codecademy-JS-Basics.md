@@ -113,10 +113,11 @@ const myAge = arg1 => 98 * 81;
 ```
 
 #### Function Declaration vs Function Expression
+[Function Declaration vs Function Expression](https://stackoverflow.com/questions/1013385/what-is-the-difference-between-a-function-expression-vs-declaration-in-javascrip)
 - Function declarations load before any code is executed.
 - Function expressions load only when the interpreter reaches that line of code.
 
-
+So if you try to call an FE before it's loaded, you'll get an error! If you call an FD instead, it'll always work, because no code can be called until all declarations are loaded.
 
 
 
