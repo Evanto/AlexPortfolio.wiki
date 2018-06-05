@@ -119,7 +119,18 @@ const myAge = arg1 => 98 * 81;
 - Function declarations load before any code is executed.
 - Function expressions load only when the interpreter reaches that line of code.
 
-So if you try to call an FE before it's loaded, you'll get an error! If you call an FD instead, it'll always work, because no code can be called until all declarations are loaded.
+If you try to call an FE before it's loaded, you'll get an error. If you call an FD instead, it always works, because no code can be called until all declarations are loaded.
+
+#### When use FD and when FE?
+Chris Ferdinandi's take:
+[Function expressions vs. function declarations (gomakethings.com)](https://gomakethings.com/function-expressions-vs-function-declarations/)      
+- It's a matter of personal preference
+- The more important thing is to pick 1 style of writing functions and stick with it throughout your code
+- If you need to call a function before it’s declared, then, of course, use FD 
+- I personally prefer FEs, and use them extensively in all of my code. I like them for one reason: they force more structure into the code base.
+- With FEs, I cannot call a function before I’ve expressed it, so my code has a nice, neat structure. Functions that call other functions are written in a specific order every time, because they won’t work otherwise. And any code I run to kick things off happens at the end of the file. 
+
+    
 
 
 
