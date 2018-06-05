@@ -114,8 +114,8 @@ const myAge = arg1 => 98 * 81;
 ```
 
 #### Function Declaration vs Function Expression
-[Function Declaration vs Function Expression](https://stackoverflow.com/questions/1013385/what-is-the-difference-between-a-function-expression-vs-declaration-in-javascrip)     
-[Function expressions vs. function declarations](https://gomakethings.com/function-expressions-vs-function-declarations/)
+[Function Declaration vs Function Expression (SO)](https://stackoverflow.com/questions/1013385/what-is-the-difference-between-a-function-expression-vs-declaration-in-javascrip)     
+[Function expressions vs. function declarations (gomakethings.com)](https://gomakethings.com/function-expressions-vs-function-declarations/)      
 - Function declarations load before any code is executed.
 - Function expressions load only when the interpreter reaches that line of code.
 
