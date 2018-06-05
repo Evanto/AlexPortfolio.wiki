@@ -11,14 +11,14 @@ Rewritable variables with differences in scope in cases of Block, Redeclaration,
 - `let` is visible only inside the block (loop)   
 ```
 function allyIlliterate() {
-    //tuce is NOT VISIBLE here
+    //tuce is NOT visible here
 
     for( let tuce = 0; tuce < 5; tuce++ ) {
         //tuce is only VISIBLE here (and in the for() parentheses)
         //and there is a separate tuce variable for each iteration of the loop
     }
 
-    //tuce is NOT VISIBLE here
+    //tuce is NOT visible here
 }
 
 function byE40() {
