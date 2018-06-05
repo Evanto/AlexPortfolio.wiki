@@ -6,8 +6,7 @@
 Constant (non-rewritable) variables. You assign them once and can't reassign.
 #### let, var
 Rewritable variables with differences in scope in cases of Block, Redeclaration, Global.    
-- Block 
-If you have a function with a block inside (ex.: loop):
+- Block: If you have a function with a block inside (ex.: loop):  
 - `var` is visible anywhere in the function    
 - `let` is visible only inside the block (loop)   
 ```
