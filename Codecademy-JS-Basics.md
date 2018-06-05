@@ -93,6 +93,7 @@ JS Function types:
 function myAge() = {
 }
 ```
+No `;` in the end!
 #### Function expression
 ```
 const myAge() = function {
