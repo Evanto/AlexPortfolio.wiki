@@ -33,7 +33,7 @@ function byE40() {
 }
 ```
 - Redeclaration      
-Assuming strict mode, `var` lets you re-declare the same variable in the same scope. `let` will not.     
+Under strict mode, `var` lets you re-declare the same variable in the same scope. `let` won't:     
 ```
 'use strict';
 var me = 'foo';
