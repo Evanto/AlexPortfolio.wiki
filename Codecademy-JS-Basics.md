@@ -34,9 +34,8 @@ function byE40() {
     //nish *is* visible out here
 }
 ```
-Redeclaration
-Assuming strict mode, `var` lets you re-declare the same variable in the same scope. 
-`let` will not.
+- Redeclaration   
+Assuming strict mode, `var` lets you re-declare the same variable in the same scope. `let` will not.   
 ```
 'use strict';
 var me = 'foo';
@@ -47,7 +46,16 @@ var me = 'bar'; // No problem, `me` is replaced.
 let me = 'foo';
 let me = 'bar'; // SyntaxError: Identifier 'me' has already been declared
 ```
+- Global 
+`var` and `let` behave similarly (globally) when used as global variables.
+However, `var` global variables can be used as properties on a global `window` object, but `let` can't:
+```
+var i = 'able'; // globally scoped
+let me = 'go';  // globally scoped
 
+console.log(window.i); // 'able'
+console.log(window.me); // undefined
+```
 
 
 They are similar in: 
