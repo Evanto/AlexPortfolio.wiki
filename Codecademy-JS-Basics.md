@@ -45,8 +45,8 @@ let me = 'foo';
 let me = 'bar'; // SyntaxError: Identifier 'me' has already been declared
 ```
 - Global     
-As global variables, `var` and `let` behave similarly global.    
-However, `var` global variables can be used as properties on a global `window` object, but `let` can't:    
+As global variables, `var` and `let` are scoped similarly (globally).    
+Yet `var` global variables can be used as properties on a global `window` object, but `let` can't:    
 ```
 var i = 'able'; // globally scoped
 let me = 'go';  // globally scoped
