@@ -6,7 +6,8 @@
 constant (not rewritable) variables. You assign them a value once and can't reassign it.
 #### let, var
 Rewritable variables with differences in scope in cases of Block, Redeclaration, Global.    
-Block    
+- Block 
+   
 If you have a function with a block inside (ex.: loop):
 - `var` is visible anywhere in the function    
 - `let` is visible only inside the block (loop)   
@@ -33,6 +34,22 @@ function byE40() {
     //nish *is* visible out here
 }
 ```
+Redeclaration
+Assuming strict mode, `var` lets you re-declare the same variable in the same scope. 
+`let` will not.
+```
+'use strict';
+var me = 'foo';
+var me = 'bar'; // No problem, `me` is replaced.
+```
+```
+'use strict';
+let me = 'foo';
+let me = 'bar'; // SyntaxError: Identifier 'me' has already been declared
+```
+
+
+
 They are similar in: 
 - global scope
 - Functions
