@@ -112,7 +112,12 @@ const myAge = () => {
 const myAge = arg1 => 98 * 81;
 ```
 
-// function declaration
-function isEven(num) {  
-  return num % 2 === 0;
-}
+#### Function Declaration vs Function Expression
+- Function declarations load before any code is executed.
+- Function expressions load only when the interpreter reaches that line of code.
+
+
+
+
+
+
