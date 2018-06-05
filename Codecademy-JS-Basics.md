@@ -70,6 +70,16 @@ console.log(window.me); // undefined
 
 Also, variables declared with `let` are not accessible before they are declared in their enclosing block. This will throw a ReferenceError exception.
 
+#### var, let or const
+[var, let, or const? (Medium)](https://medium.com/javascript-scene/javascript-es6-var-let-or-const-ba58b8dcde75)       
+- KISS: a single identifier should only be used to represent a single concept.     
+- If I don’t need to reassign, `const` is my default choice over `let` because I want the usage to be as clear as possible in the code.     
+- I use `let` when I need to reassign a variable. Because I use one variable to represent one thing, the use case for `let` tends to be for loops or math algorithms.     
+- I don’t use `var` in ES6. There is value in block scope for loops, but I can’t think of a situation where I’d prefer `var` over `let`.     
+- `const` is a signal that the identifier won’t be reassigned.     
+- `let`, is a signal that the variable may be reassigned, such as a counter in a loop, or a value swap in an algorithm. It also signals that the variable will be used only in the block it’s defined in, which is not always the entire containing function.    
+- `var` is now the weakest signal available when you define a variable in JavaScript. The variable may or may not be reassigned, and the variable may or may not be used for an entire function, or just for the purpose of a block or loop.     
+
 ### 1.2 Functions       
 
 // function declaration
