@@ -89,11 +89,13 @@ JS Function types:
 - 
 
 #### Function declaration 
+Always starts with the word `function`
+No `;`!
 ```
 function myAge() = {
 }
 ```
-No `;` in the end!
+
 #### Function expression
 ```
 const myAge() = function {
