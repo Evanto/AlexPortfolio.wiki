@@ -1,8 +1,8 @@
  ## 1. Introduction
 
 ### 1.1 Variables
-[Difference between using “let” and “var” (SO)](https://stackoverflow.com/questions/762011/whats-the-difference-between-using-let-and-var-to-declare-a-variable-in-jav)
-[var, let, or const? (Medium)](https://medium.com/javascript-scene/javascript-es6-var-let-or-const-ba58b8dcde75)
+[Difference between using “let” and “var” (SO)](https://stackoverflow.com/questions/762011/whats-the-difference-between-using-let-and-var-to-declare-a-variable-in-jav)          
+[var, let, or const? (Medium)](https://medium.com/javascript-scene/javascript-es6-var-let-or-const-ba58b8dcde75)    
 #### const
 Constant (non-rewritable) variables. You assign them once and can't reassign.
 #### let, var
