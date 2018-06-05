@@ -81,6 +81,32 @@ Also, variables declared with `let` are not accessible before they are declared 
 - `var` is now the weakest signal available when you define a variable in JavaScript. The variable may or may not be reassigned, and the variable may or may not be used for an entire function, or just for the purpose of a block or loop.     
 
 ### 1.2 Functions       
+JS Function types:
+- Function Declaration
+- Function Expression
+- Arrow Function
+- Arrow function concise body
+- 
+
+#### Function declaration 
+```
+function myAge() = {
+}
+```
+#### Function expression
+```
+const myAge() = function {
+};
+```
+#### Arrow function
+```
+const myAge = () => {
+};
+```
+#### Arrow 
+```
+const myAge = arg1 => 98 * 81;
+```
 
 // function declaration
 function isEven(num) {  
