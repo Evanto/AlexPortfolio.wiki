@@ -5,7 +5,17 @@
 #### const
 Constant (non-rewritable) variables. You assign them once and can't reassign.
 #### let, var
-Rewritable variables with differences in scope in cases of Block, Redeclaration, Global.    
+Rewritable variables with differences in scope/behaviour in cases of Block, Redeclaration, Global.    
+var:     
+- available anywhere in a function, even if declared in a block inside it
+- as a global variable, can be used as a property on a global object
+- under strict mode, can be reassigned in the same scope
+
+let:     
+- available only in the block where it declared, not available in its function
+- can't be used as a property on a global object
+- under strict mode, can't be reassigned     
+ 
 - Block: If you have a function with a block inside (ex.: loop):  
 - `var` is visible anywhere in the function    
 - `let` is visible only inside the block (loop)   
