@@ -1,7 +1,7 @@
  ## 1. Introduction
 
 ### 1.1 Variables
-
+[Difference between using “let” and “var”](https://stackoverflow.com/questions/762011/whats-the-difference-between-using-let-and-var-to-declare-a-variable-in-jav)
 #### const
 constant (not rewritable) variables. You assign them a value once and can't reassign it.
 #### let, var
