@@ -1,4 +1,4 @@
- ## 1. Introduction
+ ## 1. Introduction & Functions
 
 ### 1.1 Variables
 [Difference between using “let” and “var” (SO)](https://stackoverflow.com/questions/762011/whats-the-difference-between-using-let-and-var-to-declare-a-variable-in-jav)          
@@ -130,7 +130,16 @@ Chris Ferdinandi's take:
 - I personally prefer FEs, and use them extensively in all of my code. I like them for one reason: they force more structure into the code base.
 - With FEs, I cannot call a function before I’ve expressed it, so my code has a nice, neat structure. Functions that call other functions are written in a specific order every time, because they won’t work otherwise. And any code I run to kick things off happens at the end of the file. 
 
-    
+### 1.3 Arrays
+[JavaScript array push, pop, shift, unshift: how to remember the difference (dev.to)](https://dev.to/yaphi1/javascript-array-push-pop-shift-unshift-how-to-remember-the-difference)
+#### Push, Pop, Shift, Unshift
+These 4 methods are from addig/removing items fro the end/beginning of an array.
+How to remember:
+"P" words - work with the end of array
+"shift" words - work with the beginnig (they shift an array since they add/remove items at the beginning)
+Long words add (Unshift, Push)
+Short words remove (Shift, Pop)
+  
 
 
 
