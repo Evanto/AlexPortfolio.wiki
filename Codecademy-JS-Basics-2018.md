@@ -135,10 +135,13 @@ Chris Ferdinandi's take:
 #### Push, Pop, Shift, Unshift
 These 4 methods are from addig/removing items fro the end/beginning of an array.
 How to remember:
-"P" words - work with the end of array
-"shift" words - work with the beginnig (they shift an array since they add/remove items at the beginning)
-Long words add (Unshift, Push)
-Short words remove (Shift, Pop)
+"P" words - work with the end of array     
+"shift" words - work with the beginnig (they shift an array since they add/remove items at the beginning)     
+Long words add (Unshift, Push)     
+Short words remove (Shift, Pop)     
+[JavaScript array push, pop, shift, unshift: how to remember the difference (simplestepscode.com)](https://simplestepscode.com/array-push-pop-shift-unshift/)
+[How can I add new array elements at the beginning of an array in JavaScript?
+(SO)](https://stackoverflow.com/questions/8073673/how-can-i-add-new-array-elements-at-the-beginning-of-an-array-in-javascript)
   
 
 
